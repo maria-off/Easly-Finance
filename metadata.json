@@ -1,0 +1,6 @@
+{
+  "name": "Easiy Finance",
+  "description": "Premium personal finance dashboard featuring intelligent bank transactions integration, smart notifications, custom account and credit limits, detailed monthly reports, printable PDF and spreadsheet exports, and an AI-powered fiscal health analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
